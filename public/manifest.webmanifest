@@ -1,0 +1,24 @@
+{
+  "name": "Authenticator",
+  "short_name": "Authenticator",
+  "description": "Verification codes on this device, for mobile and web.",
+  "start_url": "/#/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan a QR code",
+      "url": "/#/scan"
+    }
+  ]
+}
